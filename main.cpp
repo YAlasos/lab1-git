@@ -1,3 +1,903 @@
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
 // Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
 // Выполнил: Фамилия И. О., группа XX-XX.
 #include <iostream>
@@ -52,6 +952,582 @@ int main() {
             cout << "Введите массу m и объём V: ";
             cin >> m >> V;
             if (inputFailed()) {
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
+/ Лабораторная работа № 1.Калькулятор плотности. Вариант 27.
+// Выполнил: Фамилия И. О., группа XX-XX.
+#include <iostream>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Плотность по массе m и объёму V: rho = m / V
+double density(double m, double V) {
+    return m / V;
+}
+
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
+// Объём по массе m и плотности rho: V = m / rho
+double volumeFromDensity(double m, double rho) {
+    return m / rho;
+}
+
+// Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
+bool inputFailed() {
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        return true;
+    }
+    return false;
+}
+
+// ===== Главная функция: меню =====
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T To Spell   
                 cout << "Ошибка: нужно вводить числа.\n";
             } else if (V <= 0) {
                 cout << "Ошибка: объём должен быть положительным.\n";
@@ -90,4 +1566,7 @@ int main() {
     } while (choice != 0);
 
     return 0;
+
 }
+
+// Проверка синхронизации двух копий Git
