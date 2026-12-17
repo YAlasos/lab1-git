@@ -10,6 +10,11 @@ double density(double m, double V) {
     return m / V;
 }
 
+// Масса по плотности rho и объёму V: m = rho * V
+double massFromDensity(double rho, double V) {
+    return rho * V;
+}
+
 // Проверка: если ввод не удался (например, ввели букву), сбрасываем ошибку
 bool inputFailed() {
     if (cin.fail()) {
@@ -23,11 +28,12 @@ bool inputFailed() {
 // ===== Главная функция: меню =====
 int main() {
     int choice;
-    double m, V;
+    double m, V, rho;
 
     do {
         cout << "\n=== Вариант 27: плотность вещества ===\n";
         cout << "1. Плотность (по массе и объёму)\n";
+        cout << "2. Масса (по плотности и объёму)\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
@@ -45,6 +51,17 @@ int main() {
                 cout << "Ошибка: объём должен быть положительным.\n";
             } else {
                 cout << "Плотность = " << density(m, V) << "\n";
+            }
+            break;
+        case 2:
+            cout << "Введите плотность rho и объём V: ";
+            cin >> rho >> V;
+            if (inputFailed()) {
+                cout << "Ошибка: нужно вводить числа.\n";
+            } else if (rho <= 0 || V <= 0) {
+                cout << "Ошибка: плотность и объём должны быть положительными.\n";
+            } else {
+                cout << "Масса = " << massFromDensity(rho, V) << "\n";
             }
             break;
         case 0:
